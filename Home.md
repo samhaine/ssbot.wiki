@@ -1,0 +1,13 @@
+# Bot-plugins communication
+
+## Plugins' endpoints
+
+* `/handleMessage/`
+	* payload: `{'message': 'user message content', context: {/* some js object */}}`
+	* returns: `{'response': 'bot response in string', 'status': 'ok|fail|incapable'}`
+
+## Bot's endpoints
+
+* `/register/`
+	* payload: `{'name': 'plugin name', 'url': 'url.to.plugin.endpoint', 'version': int}`
+	* returns: `{'status': 'ok|fail|noop'}`
