@@ -11,3 +11,6 @@
 * `/register/`
 	* payload: `{'name': 'plugin name', 'url': 'url.to.plugin.endpoint', 'version': int}`
 	* returns: `{'status': 'ok|fail|noop'}`
+          * `ok` - registered a plugin correctly
+          * `fail` - an error occurred
+          * `noop` - bot was already registered
