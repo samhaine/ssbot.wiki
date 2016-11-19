@@ -3,7 +3,7 @@
 ## Plugins' endpoints
 
 * `/handleMessage/`
-	* payload: `{'message': 'user message content', context: {/* some js object */}}`
+	* payload: `{'user': 'some_user_id', 'message': 'user message content', context: {/* some js object */}}`
 	* returns: `{'response': 'bot response in string', 'status': 'ok|fail|incapable'}`
 
 ## Bot's endpoints
